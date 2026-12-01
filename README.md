@@ -23,7 +23,7 @@ Ich baue Web-Apps, Mobile-Apps und KI-gestützte Tools – vom Konzept bis zum D
 - Animierte Pergamentrolle (Reanimated), tägliche Mitteilungen, Teilen mit Einladungscode
 - Optionales Konto mit Cloud-Sync über Supabase (Row Level Security), sonst komplett lokal (SQLite)
 
-➡️ [Code](https://github.com/Lamine-Abdouraman/FeelSoFree-Philosophy) · Expo · React Native · TypeScript · Supabase
+➡️ [Live-Demo](https://lamine-abdouraman.github.io/FeelSoFree-Philosophy/) · [Code](https://github.com/Lamine-Abdouraman/FeelSoFree-Philosophy) · Expo · React Native · TypeScript · Supabase
 
 ---
 
