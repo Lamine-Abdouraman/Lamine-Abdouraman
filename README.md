@@ -25,11 +25,20 @@ Ich baue Web-Apps, Mobile-Apps und KI-gestützte Tools – vom Konzept bis zum D
 
 ➡️ [Live-Demo](https://lamine-abdouraman.github.io/FeelSoFree-Philosophy/) · [Code](https://github.com/Lamine-Abdouraman/FeelSoFree-Philosophy) · Expo · React Native · TypeScript · Supabase
 
+#### 🪐 [ORBIT – Website im Abo](https://github.com/Lamine-Abdouraman/orbit-weborbit) – Landingpage für mein eigenes Angebot
+
+- Homepages für Startups und kleine Unternehmen: kostenlos gebaut, 150 €/Monat inkl. Hosting und Änderungen
+- Animiertes Schwarzes Loch als Hero (eigene Canvas-Animation)
+- Zweisprachig DE/EN über die URL, SEO mit Open Graph, `hreflang` und strukturierten Daten (JSON-LD)
+- Kontaktformular ohne eigenen Server, Build als einzelne HTML-Datei
+
+➡️ [Live: weborbit.at](https://weborbit.at) · [Code](https://github.com/Lamine-Abdouraman/orbit-weborbit) · React 19 · TypeScript · Vite · Tailwind CSS 4
+
 ---
 
 ### 🛠️ Tech-Stack
 
-`JavaScript` `TypeScript` `React` `React Native / Expo` `Vite` `Node.js` `PHP` `HTML/CSS` `Firebase` `Supabase` `SQLite` `Claude API` `Git`
+`JavaScript` `TypeScript` `React` `React Native / Expo` `Tailwind CSS` `Vite` `Node.js` `PHP` `HTML/CSS` `Firebase` `Supabase` `SQLite` `Claude API` `Git`
 
 ### 🎓 Ausbildung
 
